@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="44" viewBox="0 0 760 44" fill="none" role="img">
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;}
+.k{fill:#7d8590;font-size:12px;letter-spacing:.14em}
+.s{fill:#7d8590;font-size:12.5px}
+.b{font-weight:700}
+.in{animation:in .7s ease-out backwards}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.arc{animation:sweep 1.3s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes sweep{from{stroke-dashoffset:var(--c)}}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes grow{from{transform:scaleX(0)}}
+.blink{animation:bl 1.1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{50%{opacity:.45}}
+
+</style>
+<defs>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#22e5ff" stop-opacity="0"/><stop offset=".25" stop-color="#22e5ff"/><stop offset=".75" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<linearGradient id="gbar" x1="0" x2="1"><stop offset="0" stop-color="#1bc0d8"/><stop offset="1" stop-color="#22e5ff"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#161d2a"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="759" height="43" rx="16" fill="#090c13" stroke="#1b2433"/>
+<rect x="1" y="1" width="758" height="42" rx="15" fill="url(#dots)" opacity=".7"/>
+<rect x="60" y=".5" width="640" height="1.5" fill="url(#hair)" opacity=".9"/>
+<rect x="1" y="1" width="86" height="42" rx="15" fill="#22e5ff"/><rect x="40" y="1" width="47" height="42" fill="#22e5ff"/><text x="44" y="27" text-anchor="middle" font-size="12.5" font-weight="700" fill="#090c13">NORMAL</text><circle cx="112" cy="22" r="4" fill="none" stroke="#a78bfa" stroke-width="1.6"/><text x="124" y="27" font-size="12.5" fill="#a78bfa">main</text><text x="190" y="27" font-size="12.5" fill="#7d8590">FathimaMehrinVS/README.md</text><text x="736" y="27" text-anchor="end" font-size="12.5" fill="#7d8590">synced 2026-11-28 14:41 UTC</text><circle class="pulse" cx="508" cy="22" r="4" fill="#4ade80"/>
+</svg>
